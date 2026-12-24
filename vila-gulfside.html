@@ -198,6 +198,11 @@ a:hover .hl::after,a.hl:hover::after{width:100%}
 .pf-card{max-width:420px}
 .pf-co{align-self:flex-start;text-align:left}
 }
+/* mobil: celé fotky, bez ořezu */
+@media (max-width:760px){
+.pt-cover .ph,.flow .f-full .ph,.flow .f-half .ph,.flow .pair .ph,.flow .pair.skpair .ph{aspect-ratio:auto;height:auto}
+.pt-cover .ph img,.flow .ph img{height:auto}
+}
 </style>
 </head>
 <body>
@@ -219,7 +224,7 @@ a:hover .hl::after,a.hl:hover::after{width:100%}
     <span class="label st"><span class="dot prep"></span><span data-i="st.prep"></span></span>
     
   </div>
-  <div class="pt-cover rv" style="--d:.2s"><div class="ph"><img src="assets/gulf-cover-1600.jpg" alt="Vila GulfSide · Longboat Key, Florida" fetchpriority="high" onerror="imgFail(this)"></div></div>
+  <div class="pt-cover rv" style="--d:.2s"><div class="ph"><img width="1600" height="900" src="assets/gulf-cover-1600.jpg" alt="Vila GulfSide · Longboat Key, Florida" fetchpriority="high" onerror="imgFail(this)"></div></div>
 </section>
 <section class="pt-int">
   <span class="label" data-i="p.int"></span>
@@ -230,7 +235,7 @@ a:hover .hl::after,a.hl:hover::after{width:100%}
 <section class="pt-path">
   <span class="label" data-i="t.head"></span>
   <div class="sk rv">
-    <div class="spec-frame full"><span class="anno" data-i="p.skanno"></span><img class="skimg" loading="lazy" src="assets/gulf-sketch-water-1600.jpg" alt="Vila GulfSide · skica architekta" onerror="imgFail(this)"></div>
+    <div class="spec-frame full"><span class="anno" data-i="p.skanno"></span><img width="1600" height="900" class="skimg" loading="lazy" src="assets/gulf-sketch-water-1600.jpg" alt="Vila GulfSide · skica architekta" onerror="imgFail(this)"></div>
     <span class="label cap">Vila GulfSide · No. 004</span>
   </div>
   <div class="rv" style="--d:.15s">
@@ -250,10 +255,10 @@ a:hover .hl::after,a.hl:hover::after{width:100%}
   </div>
 </section>
 
-<div class="flow"><figure class="f-full rv"><div class="ph"><img loading="lazy" src="assets/gulf-01-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
-<figure class="f-half rv"><div class="ph"><img loading="lazy" src="assets/gulf-02-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
-<figure class="f-full rv"><div class="ph"><img loading="lazy" src="assets/gulf-03-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
-<div class="pair rv skpair"><div class="ph"><img loading="lazy" src="assets/gulf-04-1600.jpg" alt="Vila GulfSide · Longboat Key, Florida" onerror="imgFail(this)"></div><div class="spec-frame full"><img class="skimg" loading="lazy" src="assets/gulf-render.jpg" alt="Vila GulfSide · skica architekta" onerror="imgFail(this)"></div></div></div>
+<div class="flow"><figure class="f-full rv"><div class="ph"><img width="1024" height="576" loading="lazy" src="assets/gulf-01-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
+<figure class="f-half rv"><div class="ph"><img width="1024" height="557" loading="lazy" src="assets/gulf-02-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
+<figure class="f-full rv"><div class="ph"><img width="768" height="575" loading="lazy" src="assets/gulf-03-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
+<div class="pair rv skpair"><div class="ph"><img width="1024" height="593" loading="lazy" src="assets/gulf-04-1600.jpg" alt="Vila GulfSide · Longboat Key, Florida" onerror="imgFail(this)"></div><div class="spec-frame full"><img width="1365" height="768" class="skimg" loading="lazy" src="assets/gulf-render.jpg" alt="Vila GulfSide · skica architekta" onerror="imgFail(this)"></div></div></div>
 <a class="nextw rv" href="hotel-longboat-key">
   <span class="nw-l" data-i="p.next"></span>
   <span class="nw-img"><span class="ph"><img loading="lazy" src="assets/hotel-sketch-900.jpg" alt="Hotel Longboat Key" onerror="imgFail(this)"></span></span>

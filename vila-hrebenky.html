@@ -198,6 +198,11 @@ a:hover .hl::after,a.hl:hover::after{width:100%}
 .pf-card{max-width:420px}
 .pf-co{align-self:flex-start;text-align:left}
 }
+/* mobil: celé fotky, bez ořezu */
+@media (max-width:760px){
+.pt-cover .ph,.flow .f-full .ph,.flow .f-half .ph,.flow .pair .ph,.flow .pair.skpair .ph{aspect-ratio:auto;height:auto}
+.pt-cover .ph img,.flow .ph img{height:auto}
+}
 </style>
 </head>
 <body>
@@ -219,7 +224,7 @@ a:hover .hl::after,a.hl:hover::after{width:100%}
     <span class="label st"><span class="dot done"></span><span data-i="st.done"></span> · MMXXIV</span>
     <span class="label sold"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.6 L9.6 18 L20 6.4"/></svg><span data-i="st.sold"></span></span>
   </div>
-  <div class="pt-cover rv" style="--d:.2s"><div class="ph"><img src="assets/hreb-04-1600.jpg" alt="Vila Hřebenky · Praha 5" fetchpriority="high" onerror="imgFail(this)"></div></div>
+  <div class="pt-cover rv" style="--d:.2s"><div class="ph"><img width="1600" height="1036" src="assets/hreb-04-1600.jpg" alt="Vila Hřebenky · Praha 5" fetchpriority="high" onerror="imgFail(this)"></div></div>
 </section>
 <section class="pt-int">
   <span class="label" data-i="p.int"></span>
@@ -230,7 +235,7 @@ a:hover .hl::after,a.hl:hover::after{width:100%}
 <section class="pt-path">
   <span class="label" data-i="t.head"></span>
   <div class="sk rv">
-    <div class="spec-frame full"><span class="anno" data-i="p.skanno"></span><img class="skimg" loading="lazy" src="assets/hreb-sketch.jpg" alt="Vila Hřebenky · skica architekta" onerror="imgFail(this)"></div>
+    <div class="spec-frame full"><span class="anno" data-i="p.skanno"></span><img width="1159" height="912" class="skimg" loading="lazy" src="assets/hreb-sketch.jpg" alt="Vila Hřebenky · skica architekta" onerror="imgFail(this)"></div>
     <span class="label cap">Vila Hřebenky · No. 001</span>
   </div>
   <div class="rv" style="--d:.15s">
@@ -251,16 +256,16 @@ a:hover .hl::after,a.hl:hover::after{width:100%}
   </div>
 </section>
 
-<div class="flow"><figure class="f-full rv"><div class="ph"><img loading="lazy" src="assets/hreb-07-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
-<figure class="f-half rv"><div class="ph"><img loading="lazy" src="assets/hreb-01-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
-<figure class="f-full rv"><div class="ph"><img loading="lazy" src="assets/hreb-02-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
-<figure class="f-half r rv"><div class="ph"><img loading="lazy" src="assets/hreb-03-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
-<figure class="f-full rv"><div class="ph"><img loading="lazy" src="assets/hreb-05-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
-<figure class="f-half rv"><div class="ph"><img loading="lazy" src="assets/hreb-06-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
-<figure class="f-full rv"><div class="ph"><img loading="lazy" src="assets/hreb-08-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
-<figure class="f-half r rv"><div class="ph"><img loading="lazy" src="assets/hreb-09-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
-<figure class="f-full rv"><div class="ph"><img loading="lazy" src="assets/hreb-10-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
-<div class="pair rv skpair"><div class="ph"><img loading="lazy" src="assets/hreb-11-1600.jpg" alt="Vila Hřebenky · Praha 5" onerror="imgFail(this)"></div><div class="spec-frame full"><img class="skimg" loading="lazy" src="assets/hreb-sketch-2.jpg" alt="Vila Hřebenky · skica architekta" onerror="imgFail(this)"></div></div></div>
+<div class="flow"><figure class="f-full rv"><div class="ph"><img width="1600" height="1066" loading="lazy" src="assets/hreb-07-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
+<figure class="f-half rv"><div class="ph"><img width="1600" height="1260" loading="lazy" src="assets/hreb-01-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
+<figure class="f-full rv"><div class="ph"><img width="1600" height="1151" loading="lazy" src="assets/hreb-02-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
+<figure class="f-half r rv"><div class="ph"><img width="1599" height="1066" loading="lazy" src="assets/hreb-03-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
+<figure class="f-full rv"><div class="ph"><img width="1600" height="1066" loading="lazy" src="assets/hreb-05-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
+<figure class="f-half rv"><div class="ph"><img width="1600" height="1066" loading="lazy" src="assets/hreb-06-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
+<figure class="f-full rv"><div class="ph"><img width="1600" height="1621" loading="lazy" src="assets/hreb-08-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
+<figure class="f-half r rv"><div class="ph"><img width="1600" height="1066" loading="lazy" src="assets/hreb-09-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
+<figure class="f-full rv"><div class="ph"><img width="1600" height="1066" loading="lazy" src="assets/hreb-10-1600.jpg" alt="" onerror="imgFail(this)"></div></figure>
+<div class="pair rv skpair"><div class="ph"><img width="1600" height="1066" loading="lazy" src="assets/hreb-11-1600.jpg" alt="Vila Hřebenky · Praha 5" onerror="imgFail(this)"></div><div class="spec-frame full"><img width="1264" height="842" class="skimg" loading="lazy" src="assets/hreb-sketch-2.jpg" alt="Vila Hřebenky · skica architekta" onerror="imgFail(this)"></div></div></div>
 <a class="nextw rv" href="vila-podoli">
   <span class="nw-l" data-i="p.next"></span>
   <span class="nw-img"><span class="ph"><img loading="lazy" src="assets/podoli-900.jpg" alt="Vila Podolí" onerror="imgFail(this)"></span></span>
